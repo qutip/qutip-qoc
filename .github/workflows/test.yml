@@ -11,6 +11,21 @@ jobs:
       fail-fast: false
       matrix:
         include:
+          - case-name: ubuntu-python3.11
+            os: ubuntu-latest
+            qutip-version: "release"
+            python-version: "3.11"
+
+          - case-name: macOs-python3.11
+            os: macOS-latest
+            qutip-version: "release"
+            python-version: "3.11"
+
+          - case-name: windows-python3.11
+            os: windows-latest
+            qutip-version: "release"
+            python-version: "3.11"
+
           - case-name: ubuntu-python3.12
             os: ubuntu-latest
             qutip-version: "@master"
