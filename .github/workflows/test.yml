@@ -30,6 +30,11 @@ jobs:
             qutip-version: "@master"
             python-version: "3.12"
 
+          - case-name: ubuntu-python3.12-qutip-release
+            os: ubuntu-latest
+            qutip-version: "release"
+            python-version: "3.12"
+
           - case-name: macOs-python3.12
             os: macOS-latest
             qutip-version: "@master"
@@ -52,6 +57,11 @@ jobs:
         if: ${{ matrix.qutip-version == '@master' }}
         run: |
           python -m pip install 'git+https://github.com/qutip/qutip.git${{ matrix.qutip-version }}'
+
+      - name: Install released QuTiP
+        if: ${{ matrix.qutip-version == 'release' }}
+        run: |
+          python -m pip install --upgrade qutip
 
       - name: Install qutip-qtrl from GitHub
         if: ${{ matrix.qutip-version == '@master' }}
