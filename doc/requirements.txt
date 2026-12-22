@@ -6,13 +6,13 @@ qutip>=5.0.1
 cython>=0.29.33
 numpydoc==1.5.0
 matplotlib>=3.6.1
-docutils==0.18.1
+docutils==0.23.1
 alabaster==0.7.12
 Babel==2.9.1
-certifi==2026.10.19
+certifi==2026.11.20
 chardet==4.0.0
 colorama==0.4.4
-idna==3.20
+idna==3.22
 imagesize==1.4.1
 Jinja2==3.1.6
 MarkupSafe==2.0.1
@@ -32,4 +32,4 @@ sphinxcontrib-htmlhelp==2.0.1
 sphinxcontrib-jsmath==1.0.1
 sphinxcontrib-qthelp==1.0.3
 sphinxcontrib-serializinghtml==1.1.5
-urllib3==2.8.0
+urllib3==2.8.1
